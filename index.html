@@ -8,8 +8,8 @@
     />
     <link rel="icon" href="data:," />
     <title>Toy Racing</title>
-    <script type="module" crossorigin src="./assets/index-Sr3e0PSF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D36kNW5M.css">
+    <script type="module" crossorigin src="./assets/index-BwhlHPQ3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CihJ2POm.css">
   </head>
   <body>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
@@ -37,6 +37,18 @@
         <button id="retry" hidden onclick="location.search = '?lite=1'">
           Retry
         </button>
+      </div>
+      <div id="selector" hidden>
+        <button id="prev" aria-label="Previous car">
+          <svg viewBox="0 0 24 24"><path d="M15 4L7 12L15 20" /></svg>
+        </button>
+        <button id="next" aria-label="Next car">
+          <svg viewBox="0 0 24 24"><path d="M9 4L17 12L9 20" /></svg>
+        </button>
+        <div id="choice">
+          <span id="carName" aria-live="polite"></span>
+          <div id="swatches"></div>
+        </div>
       </div>
       <button id="play" hidden>
         <svg viewBox="0 0 24 24">
