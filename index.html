@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>Toy Racing</title>
+    <script type="module" crossorigin src="./assets/index-B4aCBUpK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DhPagEbe.css">
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="home" viewBox="0 0 24 24">
+          <path d="M2 21V8L12 2l10 6v13h-4V11H6v10zM10 15h4m-4 4h4" />
+        </symbol>
+        <symbol id="reset" viewBox="0 0 24 24">
+          <path d="M4 10a8.6 8.6 0 1 1 1 7M3 4v7h7" />
+        </symbol>
+        <symbol id="volume" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor" />
+          <path d="M16 8q4 4 0 8m3-12q7 8 0 16" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor" />
+          <path d="M16 9l6 6m-6 0l6-6" />
+        </symbol>
+      </defs>
+    </svg>
+    <div id="menu">
+      <h1><span>TOY</span><strong>RACING</strong></h1>
+      <button id="play">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M5 4Q5 1 8 3L21 11Q23 12 21 14L8 22Q5 24 5 21Z"
+            stroke="none"
+            fill="currentColor"
+          /></svg
+        >PLAY
+      </button>
+    </div>
+    <nav>
+      <button id="help" aria-label="How to play">?</button
+      ><button id="sound" aria-label="Toggle sound">
+        <svg><use href="#volume" /></svg>
+      </button>
+    </nav>
+    <section hidden id="hud">
+      <div id="score"><i></i><span>0 / 5</span></div>
+      <aside>
+        <button id="restart" aria-label="Reset car">
+          <svg><use href="#reset" /></svg></button
+        ><button id="garage" aria-label="Garage">
+          <svg><use href="#home" /></svg>
+        </button>
+      </aside>
+      <div id="notice"></div>
+      <button id="nitro">
+        <svg viewBox="0 0 32 40">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M19 0 2 23h12L10 40l21-26H18z"
+          /></svg
+        >NITRO<small></small>
+      </button>
+      <div id="pad"><b></b></div>
+    </section>
+    <dialog id="dialog">
+      <h2>How to play</h2>
+      Drive through all 5 gold rings.<br />Pick up blue bolts for Nitro.
+      <p>
+        Drag the joystick to drive and steer.<br />Pull back to brake and
+        reverse.
+      </p>
+      WASD or arrows to drive<br />Space for Nitro · R to reset<br /><button
+        id="close"
+      >
+        Got it!
+      </button>
+    </dialog>
+  </body>
+</html>
