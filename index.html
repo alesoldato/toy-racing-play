@@ -8,8 +8,8 @@
     />
     <link rel="icon" href="data:," />
     <title>Toy Racing</title>
-    <script type="module" crossorigin src="./assets/index-B4aCBUpK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DhPagEbe.css">
+    <script type="module" crossorigin src="./assets/index-CSiKrfL-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CDabA4EE.css">
   </head>
   <body>
     <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
@@ -32,7 +32,13 @@
     </svg>
     <div id="menu">
       <h1><span>TOY</span><strong>RACING</strong></h1>
-      <button id="play">
+      <div id="startup" role="status">
+        <span id="status">Loading…</span>
+        <button id="retry" hidden onclick="location.search = '?lite=1'">
+          Retry
+        </button>
+      </div>
+      <button id="play" hidden>
         <svg viewBox="0 0 24 24">
           <path
             d="M5 4Q5 1 8 3L21 11Q23 12 21 14L8 22Q5 24 5 21Z"
@@ -82,5 +88,16 @@
         Got it!
       </button>
     </dialog>
+    <script>
+      // Also works when an older browser cannot parse the game module.
+      setTimeout(function () {
+        var retry = document.getElementById("retry");
+        if (!document.getElementById("startup").hidden && retry.hidden) {
+          document.getElementById("status").textContent =
+            "Still loading. Check your connection or update your browser.";
+          retry.hidden = false;
+        }
+      }, 15000);
+    </script>
   </body>
 </html>
